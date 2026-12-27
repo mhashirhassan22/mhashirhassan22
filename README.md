@@ -1,19 +1,11 @@
-I am a task oriented, inquisitive, and adaptive person with zest to share ideas and engage in development projects. 
+Senior full-stack engineer in Dubai, 7+ years shipping production systems with a focus on AI/LLM products, evaluations and benchmarks.
 
-## Achievments:
+- Lead 300+ contributors on LLM training and evaluation work
+- Built and sold my own SaaS
+- Cut a 100k+ user platform's AWS costs by 50%
+- 100% Job Success Score on Upwork, 5.0 from 40+ reviews, ranked top 4 in the UAE 🇦🇪
 
-- Top Rated Plus on Upwork with 100% JSS and top 4 in ranking 🇦🇪
-- Sold 1x SaaS. Cooking another 🚀
-
-## Skills:
-- Certified Project Manager (Agile)
-- 7+ Years of experience in full stack development (hands-on 🙌 )
-- Python (Django, Flask, FastAPI), Javascript (React, Vue)
-
-## Contact:
-- [My Linkedin](https://www.linkedin.com/in/abouthashir/)
-- [Portfolio](https://www.imhashir.com/)
-
+[Portfolio](https://www.imhashir.com/) · [LinkedIn](https://www.linkedin.com/in/abouthashir/) · [Upwork](https://www.upwork.com/freelancers/~011baf80133ad8b077)
 
 <!--
 **mhashirhassan22/mhashirhassan22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

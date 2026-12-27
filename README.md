@@ -1,4 +1,4 @@
-Senior full-stack engineer in Dubai, 7+ years shipping production systems with a focus on AI/LLM products, evaluations and benchmarks.
+Forward Deployed / Full stack engineer 🇦🇪, 8+ years shipping production systems with a focus on AI/LLM products, evaluations and benchmarks.
 
 - Lead 300+ contributors on LLM training and evaluation work
 - Built and sold my own SaaS
